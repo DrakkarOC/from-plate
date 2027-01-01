@@ -1,2 +1,3 @@
-# from-plate
-From Plate — Windows downloads and update channel.
+# From Plate
+
+Публичная страница загрузки Windows-сборок. Здесь только готовый выпуск и файлы сайта. Исходный код игры и сохранения в этот репозиторий не входят.
